@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.controller.MainController"
+      style="-fx-padding: 15;">
+
+    <!-- IMAGE -->
+    <HBox alignment="CENTER">
+        <ImageView fitHeight="80" preserveRatio="true">
+            <image>
+                <Image url="@/view/pngimg.com - fish_PNG25128.png"/>
+            </image>
+        </ImageView>
+    </HBox>
+
+    <!-- TABLE -->
+    <TableView fx:id="table" prefHeight="250">
+        <columns>
+            <TableColumn fx:id="fishCol" text="Species" prefWidth="120"/>
+            <TableColumn fx:id="lakeCol" text="Lake" prefWidth="150"/>
+            <TableColumn fx:id="weightCol" text="Weight (kg)" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+    <!-- ADD -->
+    <VBox spacing="6">
+        <Label text="Add catch"/>
+
+        <HBox spacing="8">
+            <ComboBox fx:id="fishField" editable="true" promptText="Species"/>
+            <ComboBox fx:id="lakeField" editable="true" promptText="Lake name"/>
+            <TextField fx:id="weightField" promptText="Weight (kg)"/>
+            <Button text="Add" onAction="#addTask"/>
+        </HBox>
+    </VBox>
+
+    <!-- FILTER -->
+    <VBox spacing="6">
+        <Label text="Filter"/>
+
+        <HBox spacing="8">
+            <TextField fx:id="filterFish" promptText="Species"/>
+            <TextField fx:id="filterLake" promptText="Lake"/>
+            <TextField fx:id="minWeight" promptText="Min kg"/>
+            <TextField fx:id="maxWeight" promptText="Max kg"/>
+        </HBox>
+    </VBox>
+
+    <!-- ACTIONS -->
+    <HBox spacing="10">
+        <Button text="Delete" onAction="#deleteTask"/>
+        <Button text="Edit" onAction="#editTask"/>
+    </HBox>
+
+</VBox>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.controller.EditController">
+
+    <TextField fx:id="fishField" promptText="Fish"/>
+    <TextField fx:id="lakeField" promptText="Lake"/>
+    <TextField fx:id="weightField" promptText="Weight"/>
+
+    <Button text="Save" onAction="#save"/>
+
+</VBox>
